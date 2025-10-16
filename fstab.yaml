@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/amoin-magento/demo-citisignal-workshop/
+    type: markup
+
+folders:
+  /products/: /products/default
